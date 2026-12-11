@@ -1,0 +1,250 @@
+{
+  "Metadata": {
+    "title": "Cheav Sarin — អ្នកអភិវឌ្ឍន៍ Full-Stack កម្រិតចាប់ផ្តើម",
+    "description": "ផលប័ត្ររបស់ Cheav Sarin ដែលជានិស្សិតជំនាញប្រព័ន្ធព័ត៌មានគ្រប់គ្រង និងជានិស្សិតបញ្ចប់ការសិក្សាពី Korea Software HRD Center ដែលកំពុងស្វែងរកតួនាទីអ្នកអភិវឌ្ឍន៍ Full-Stack កម្រិតចាប់ផ្តើម នៅរាជធានីភ្នំពេញ ប្រទេសកម្ពុជា។",
+    "siteName": "Cheav Sarin",
+    "jobTitle": "អ្នកអភិវឌ្ឍន៍ Full-Stack កម្រិតចាប់ផ្តើម"
+  },
+  "Nav": {
+    "brandName": "ប្រវត្តិរូបផ្លូវការ",
+    "brandInitials": "CS",
+    "verified": "ប្រវត្តិរូបដែលបានផ្ទៀងផ្ទាត់",
+    "home": "ទំព័រដើម",
+    "about": "អំពីខ្ញុំ",
+    "services": "សេវាកម្ម",
+    "skills": "ជំនាញ",
+    "projects": "គម្រោង",
+    "contact": "ទំនាក់ទំនង",
+    "menu": "ម៉ឺនុយ",
+    "openMenu": "បើកម៉ឺនុយ",
+    "primary": "ការរុករកចម្បង",
+    "skipToContent": "រំលងទៅមាតិកា",
+    "certificates": "សញ្ញាបត្រ"
+  },
+  "Hero": {
+    "availability": "បើកចំហសម្រាប់ឱកាសការងារ",
+    "greeting": "សួស្តី ខ្ញុំឈ្មោះ",
+    "name": "Cheav Sarin",
+    "role": "អ្នកអភិវឌ្ឍន៍ Full-Stack កម្រិតចាប់ផ្តើម",
+    "typingPrefix": "ចូលចិត្ត",
+    "typingPhrases": ["ការអភិវឌ្ឍន៍ Full-Stack", "Spring Boot", "Next.js", "REST API"],
+    "location": "រាជធានីភ្នំពេញ ប្រទេសកម្ពុជា",
+    "viewProjects": "មើលគម្រោង",
+    "downloadCv": "ទាញយក CV",
+    "downloadResume": "ទាញយកប្រវត្តិរូបរបស់ខ្ញុំ",
+    "hireMe": "ជួលខ្ញុំ",
+    "socialLabel": "ភ្ជាប់ទំនាក់ទំនងជាមួយខ្ញុំ",
+    "contactLabel": "ព័ត៌មានទំនាក់ទំនង",
+    "emailLabel": "អ៊ីមែល",
+    "phoneLabel": "លេខទូរស័ព្ទ",
+    "scrollToAbout": "រមូរចុះទៅកាន់ផ្នែកអំពីខ្ញុំ",
+    "avatarAlt": "រូបថតរបស់ Cheav Sarin",
+    "illustrationLabel": "រូបភាពដើមរបស់អ្នកអភិវឌ្ឍន៍អង្គុយនៅតុ ដែលមានកូដនៅលើអេក្រង់ ព័ទ្ធជុំវិញដោយ Java, Spring Boot, REST API, PostgreSQL, Git និង Spring Security។",
+    "chips": {
+      "java": "Java",
+      "springBoot": "Spring Boot",
+      "restApi": "REST API",
+      "springSecurity": "Spring Security",
+      "postgresql": "PostgreSQL",
+      "git": "Git"
+    },
+    "tagline": "ខ្ញុំបង្កើត REST API ដោយប្រើ Spring Boot និងចំណុចប្រទាក់អ្នកប្រើប្រាស់ដោយប្រើ Next.js។",
+    "stats": {
+      "projects": "គម្រោង",
+      "certificates": "សញ្ញាបត្រ",
+      "yearsLearning": "ឆ្នាំសិក្សា"
+    },
+    "terminalLabel": "ផ្ទាំងកូដបង្ហាញព័ត៌មានរបស់អ្នកអភិវឌ្ឍន៍"
+  },
+  "Social": {
+    "label": "តំណភ្ជាប់សង្គម",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "facebook": "Facebook",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "email": "អ៊ីមែល"
+  },
+  "About": {
+    "title": "អំពីខ្ញុំ",
+    "description": "ខ្ញុំឈ្មោះ Cheav Sarin ជានិស្សិតជំនាញប្រព័ន្ធព័ត៌មានគ្រប់គ្រង និងជានិស្សិតបញ្ចប់ការសិក្សាពី Korea Software HRD Center ដែលរស់នៅរាជធានីភ្នំពេញ ប្រទេសកម្ពុជា។ ខ្ញុំបង្កើត REST API ផ្នែក Backend ដោយ Java, Spring Boot, PostgreSQL, Spring Security, JWT និង Docker ព្រមទាំងចំណុចប្រទាក់ Frontend ដោយ Next.js, TypeScript និង Tailwind CSS។ ខ្ញុំយកចិត្តទុកដាក់លើការរចនាដែលមានសុវត្ថិភាព កូដដែលងាយស្រួលថែទាំ និងកម្មវិធីដែលដោះស្រាយបញ្ហាពិតប្រាកដ។",
+    "techLabel": "បច្ចេកវិទ្យាដែលខ្ញុំប្រើប្រាស់",
+    "statsLabel": "ទិដ្ឋភាពរហ័ស",
+    "stats": {
+      "yearsLearning": "ឆ្នាំនៃការរៀនសូត្រ",
+      "projects": "គម្រោងដែលបានបង្កើត",
+      "award": "ពានរង្វាន់ក្រុមឆ្នើម"
+    },
+    "downloadResume": "ទាញយកប្រវត្តិរូបរបស់ខ្ញុំ",
+    "hireMe": "ជួលខ្ញុំ",
+    "illustrationAlt": "រូបភាពដើមរបស់អ្នកអភិវឌ្ឍន៍អង្គុយនៅតុ ដែលមានកូដនៅលើអេក្រង់។",
+    "chips": {
+      "springBoot": "Spring Boot",
+      "postgresql": "PostgreSQL"
+    },
+    "visualLabel": "កាតសង្ខេបប្រវត្តិរូប",
+    "profileLabel": "ប្រវត្តិអ្នកអភិវឌ្ឍន៍",
+    "available": "អាចទំនាក់ទំនងបាន",
+    "award": "ពានរង្វាន់ក្រុមឆ្នើមលេខ ៣ · Korea Software HRD Center"
+  },
+  "Services": {
+    "eyebrow": "សេវាកម្ម",
+    "title": "តើខ្ញុំអាចធ្វើអ្វីបាន?",
+    "description": "ខ្ញុំអាចជួយរចនា និងបង្កើតកម្មវិធីដែលអាចទុកចិត្តបាន — ចាប់ពីសេវាកម្ម Backend និង API រហូតដល់កម្មវិធីវេបដែលមានសុវត្ថិភាព និងភ្ជាប់ជាមួយមូលដ្ឋានទិន្នន័យ។",
+    "items": {
+      "backend": {
+        "title": "ការអភិវឌ្ឍន៍ Backend",
+        "description": "បង្កើតកម្មវិធីខាង Server ដែលអាចទុកចិត្តបាន ជាមួយ Java និង Spring Boot ចាប់ពីការរចនាដែនរហូតដល់ផលិតកម្ម។"
+      },
+      "api": {
+        "title": "ការអភិវឌ្ឍន៍ API",
+        "description": "រចនា REST API ដែលស្អាត ជាមួយការផ្ទៀងផ្ទាត់ ការគ្រប់គ្រងកំហុស និងសុវត្ថិភាពដោយ JWT។"
+      },
+      "web": {
+        "title": "ការអភិវឌ្ឍន៍វេប",
+        "description": "បង្កើតចំណុចប្រទាក់ React ដែលឆ្លើយតប ជាមួយ Tailwind CSS និងភ្ជាប់ទៅ API របស់អ្នកយ៉ាងរលូន។"
+      },
+      "database": {
+        "title": "ការរចនាមូលដ្ឋានទិន្នន័យ",
+        "description": "រចនាទិន្នន័យទំនាក់ទំនង និងសរសេរសំណួរ PostgreSQL ដែលមានប្រសិទ្ធភាព និងអាចពង្រីកបាន។"
+      },
+      "security": {
+        "title": "សុវត្ថិភាព",
+        "description": "ការពារកម្មវិធីរបស់អ្នកជាមួយ Spring Security ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណដែលមានសុវត្ថិភាព និងការកំណត់សិទ្ធិច្បាស់លាស់។"
+      },
+      "deployment": {
+        "title": "ការដាក់ពង្រាយ និង DevOps",
+        "description": "ដាក់ពង្រាយ និងដំណើរការកម្មវិធីរបស់អ្នកដោយ Docker, Linux, Nginx និង PM2 — ចាប់ពីការសាងសង់រហូតដល់ផលិតកម្ម។"
+      }
+    }
+  },
+  "Skills": {
+    "eyebrow": "ឧបករណ៍បច្ចេកទេស",
+    "description": "ភាសា Framework និងឧបករណ៍ដែលខ្ញុំប្រើដើម្បីបង្កើតសេវាកម្ម Backend ដែលអាចទុកចិត្តបាន និងចំណុចប្រទាក់វេបទំនើប។",
+    "technologies": "បច្ចេកវិទ្យា",
+    "capabilities": "សមត្ថភាពស្នូល"
+  },
+  "Languages": {
+    "eyebrow": "ការទំនាក់ទំនង",
+    "levelLabel": "កម្រិតសមត្ថភាព",
+    "items": {
+      "khmer": {
+        "name": "ខ្មែរ",
+        "level": "ភាសាកំណើត",
+        "detail": "ភាសាកំណើតសម្រាប់ការទំនាក់ទំនង និងការសហការប្រចាំថ្ងៃ។"
+      },
+      "english": {
+        "name": "អង់គ្លេស",
+        "level": "វិជ្ជាជីវៈ",
+        "detail": "សរសេរបានល្អ ព្រមទាំងអាចនិយាយ ស្តាប់ និងអានបានយ៉ាងស្ទាត់។"
+      },
+      "korean": {
+        "name": "កូរ៉េ",
+        "level": "កម្រិតដំបូង",
+        "detail": "សរសេរ និយាយ ស្តាប់ និងអានបានកម្រិតមូលដ្ឋាន ហើយកំពុងបន្តរៀន។"
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "តោះភ្ជាប់ទំនាក់ទំនង",
+    "title": "ចាប់អារម្មណ៍ធ្វើការជាមួយគ្នា?",
+    "description": "សូមអរគុណចំពោះការចំណាយពេលស្វែងយល់អំពីការងាររបស់ខ្ញុំ។ ខ្ញុំបើកចំហចំពោះឱកាសការងារផ្នែក Full-Stack កម្រិតចាប់ផ្តើម និង Backend ហើយរីករាយក្នុងការស្វែងយល់អំពីក្រុម ឬគម្រោងបន្ទាប់របស់អ្នក។",
+    "action": "ទាក់ទងខ្ញុំ",
+    "locationLabel": "ទីតាំង",
+    "socialLabel": "ភ្ជាប់ទំនាក់ទំនងជាមួយខ្ញុំ"
+  },
+  "Sections": {
+    "about": {
+      "title": "អំពីខ្ញុំ",
+      "description": "ការណែនាំខ្លីៗ និងរឿងរ៉ាវពីក្រោយការងាររបស់ខ្ញុំ នឹងត្រូវដាក់នៅទីនេះ។"
+    },
+    "services": {
+      "title": "អ្វីដែលខ្ញុំអាចធ្វើបាន?",
+      "description": "របៀបដែលខ្ញុំអាចរួមចំណែកដល់ក្រុម ឬផលិតផល នឹងត្រូវដាក់នៅទីនេះ។"
+    },
+    "education": {
+      "title": "ការអប់រំ",
+      "description": "មូលដ្ឋានគ្រឹះនៃការរៀនសូត្រ ការរចនាប្រព័ន្ធ និងវិធីសាស្ត្រដោះស្រាយបញ្ហារបស់ខ្ញុំ។",
+      "eyebrow": "ប្រវត្តិការសិក្សា"
+    },
+    "experience": {
+      "title": "ការហ្វឹកហាត់ និងបទពិសោធន៍",
+      "description": "ការហ្វឹកហាត់ជាក់ស្តែង និងការងារគម្រោងដែលបានរៀបចំវិធីសាស្ត្រសាងសង់កម្មវិធីរបស់ខ្ញុំ។",
+      "eyebrow": "កន្លែងដែលខ្ញុំបានរីកចម្រើន"
+    },
+    "skills": {
+      "title": "ជំនាញ",
+      "description": "ភាសា Framework និងឧបករណ៍ដែលខ្ញុំប្រើដើម្បីបង្កើតសេវាកម្ម Backend ដែលអាចទុកចិត្តបាន និងចំណុចប្រទាក់វេបទំនើប។"
+    },
+    "languages": {
+      "title": "ភាសា",
+      "description": "របៀបដែលខ្ញុំទំនាក់ទំនងជាមួយក្រុម អតិថិជន និងអ្នកសហការ។",
+      "eyebrow": "ការទំនាក់ទំនង"
+    },
+    "projects": {
+      "title": "គម្រោងជ្រើសរើស",
+      "description": "API Backend កម្មវិធី Full-Stack និងចំណុចប្រទាក់ដែលបង្កើតដើម្បីដោះស្រាយបញ្ហាពិតប្រាកដ។",
+      "eyebrow": "អ្វីដែលខ្ញុំបានបង្កើត",
+      "viewAll": "មើលគម្រោងទាំងអស់"
+    },
+    "achievements": {
+      "title": "សមិទ្ធផល",
+      "description": "គោលសំគាល់ និងការទទួលស្គាល់ នឹងត្រូវដាក់នៅទីនេះ។"
+    },
+    "certificates": {
+      "title": "សញ្ញាបត្រ",
+      "description": "ការបណ្តុះបណ្តាល និងពានរង្វាន់ពី Korea Software HRD Center។",
+      "eyebrow": "សមិទ្ធផល",
+      "view": "មើលវិញ្ញាបនបត្រ",
+      "verify": "ផ្ទៀងផ្ទាត់វិញ្ញាបនបត្រ"
+    },
+    "contact": {
+      "title": "ទំនាក់ទំនង",
+      "description": "ជម្រើសទំនាក់ទំនងនឹងត្រូវបន្ថែម នៅពេលវារួចរាល់។"
+    }
+  },
+  "Theme": {
+    "label": "ប្រធានបទ",
+    "light": "ពន្លឺ",
+    "dark": "ងងឹត",
+    "system": "តាមប្រព័ន្ធ",
+    "toggle": "ប្តូរប្រធានបទ",
+    "current": "ប្រធានបទបច្ចុប្បន្ន៖ {theme}"
+  },
+  "Language": {
+    "label": "ភាសា",
+    "en": "English",
+    "km": "ខ្មែរ",
+    "switch": "ប្តូរភាសា",
+    "current": "ភាសាបច្ចុប្បន្ន៖ {language}"
+  },
+  "Projects": {
+    "title": "គម្រោងរបស់ខ្ញុំ",
+    "description": "ការមើលឱ្យកាន់តែជិតលើ API កម្មវិធី Full-Stack និងចំណុចប្រទាក់ដែលខ្ញុំបានបង្កើត។",
+    "emptyTitle": "គម្រោងនឹងមកដល់ឆាប់ៗ",
+    "emptyDescription": "ការសិក្សាករណីគម្រោងនឹងត្រូវផ្សព្វផ្សាយនៅទីនេះ នៅពេលដែលពួកវាត្រូវបានបញ្ចប់។",
+    "viewProject": "មើលគម្រោង",
+    "backToProjects": "ត្រឡប់ទៅគម្រោង",
+    "backHome": "ត្រឡប់ទៅទំព័រដើម",
+    "project": "គម្រោង",
+    "eyebrow": "ផលប័ត្រ"
+  },
+  "Common": {
+    "present": "បច្ចុប្បន្ន",
+    "backToTop": "ត្រឡប់ទៅខាងលើ",
+    "loading": "កំពុងផ្ទុក…",
+    "downloadCv": "ទាញយក CV",
+    "cvComingSoon": "CV នឹងមានឆាប់ៗនេះ។",
+    "contactComingSoon": "ព័ត៌មានទំនាក់ទំនងនឹងមានឆាប់ៗនេះ។"
+  },
+  "Footer": {
+    "rights": "© {year} Cheav Sarin។ រក្សាសិទ្ធិគ្រប់យ៉ាង។",
+    "builtWith": "រចនា និងបង្កើតដោយ Cheav Sarin។",
+    "socialLabel": "តំណភ្ជាប់សង្គម"
+  },
+  "NotFound": {
+    "title": "រកមិនឃើញទំព័រ",
+    "description": "ទំព័រដែលអ្នកកំពុងស្វែងរកមិនមាន ឬត្រូវបានផ្លាស់ទី។",
+    "backHome": "ត្រឡប់ទៅទំព័រដើម"
+  }
+}

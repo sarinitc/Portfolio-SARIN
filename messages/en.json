@@ -1,0 +1,250 @@
+{
+  "Metadata": {
+    "title": "Cheav Sarin — Junior Full-Stack Developer",
+    "description": "Portfolio of Cheav Sarin, a Management Information Systems student and Korea Software HRD Center graduate seeking a Junior Full-Stack Developer role, based in Phnom Penh, Cambodia.",
+    "siteName": "Cheav Sarin",
+    "jobTitle": "Junior Full-Stack Developer"
+  },
+  "Nav": {
+    "brandName": "Official Profile",
+    "brandInitials": "CS",
+    "verified": "Verified profile",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "primary": "Primary navigation",
+    "skipToContent": "Skip to content",
+    "certificates": "Certificates"
+  },
+  "Hero": {
+    "availability": "Open to opportunities",
+    "greeting": "Hello, I'm",
+    "name": "Cheav Sarin",
+    "role": "Junior Full-Stack Developer",
+    "typingPrefix": "Passionate about",
+    "typingPhrases": ["Full-Stack Development", "Spring Boot", "Next.js", "REST API"],
+    "location": "Phnom Penh, Cambodia",
+    "viewProjects": "View Projects",
+    "downloadCv": "Download CV",
+    "downloadResume": "Download My Resume",
+    "hireMe": "Hire Me",
+    "socialLabel": "Connect with me",
+    "contactLabel": "Contact information",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "scrollToAbout": "Scroll to About",
+    "avatarAlt": "Portrait of Cheav Sarin",
+    "illustrationLabel": "An original illustration of a developer at a desk with code on the monitors, surrounded by Java, Spring Boot, REST API, PostgreSQL, Git, and Spring Security.",
+    "chips": {
+      "java": "Java",
+      "springBoot": "Spring Boot",
+      "restApi": "REST API",
+      "springSecurity": "Spring Security",
+      "postgresql": "PostgreSQL",
+      "git": "Git"
+    },
+    "tagline": "I build Spring Boot REST APIs and Next.js interfaces.",
+    "stats": {
+      "projects": "Projects",
+      "certificates": "Certificates",
+      "yearsLearning": "Years Learning"
+    },
+    "terminalLabel": "Developer profile code snippet"
+  },
+  "Social": {
+    "label": "Social links",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "facebook": "Facebook",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "email": "Email"
+  },
+  "About": {
+    "title": "About Me",
+    "description": "I'm Cheav Sarin, a Management Information Systems student and Korea Software HRD Center graduate based in Phnom Penh, Cambodia. I build backend REST APIs with Java, Spring Boot, PostgreSQL, Spring Security, JWT, and Docker, and frontend interfaces with Next.js, TypeScript, and Tailwind CSS. I care about secure design, maintainable code, and software that solves real problems.",
+    "techLabel": "Technologies I work with",
+    "statsLabel": "A quick snapshot",
+    "stats": {
+      "yearsLearning": "Years Learning",
+      "projects": "Projects Built",
+      "award": "Top Team Award"
+    },
+    "downloadResume": "Download My Resume",
+    "hireMe": "Hire Me",
+    "illustrationAlt": "An original illustration of a developer at a desk with code on the monitors.",
+    "chips": {
+      "springBoot": "Spring Boot",
+      "postgresql": "PostgreSQL"
+    },
+    "visualLabel": "Profile summary card",
+    "profileLabel": "Developer profile",
+    "available": "Available",
+    "award": "3rd Place Top Team Award · Korea Software HRD Center"
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "title": "What can I do?",
+    "description": "I can help design and build reliable software — from backend services and APIs to secure, database-backed web applications.",
+    "items": {
+      "backend": {
+        "title": "Backend Development",
+        "description": "Build reliable server-side apps with Java and Spring Boot, from domain models to production."
+      },
+      "api": {
+        "title": "API Development",
+        "description": "Design clean REST APIs with validation, consistent errors, and JWT-based security."
+      },
+      "web": {
+        "title": "Web Development",
+        "description": "Create responsive React interfaces with Tailwind CSS that connect cleanly to your APIs."
+      },
+      "database": {
+        "title": "Database Design",
+        "description": "Model relational data and write efficient PostgreSQL queries that scale with your app."
+      },
+      "security": {
+        "title": "Security",
+        "description": "Protect your app with Spring Security, secure authentication, and clear authorization rules."
+      },
+      "deployment": {
+        "title": "Deployment & DevOps",
+        "description": "Ship and operate your app with Docker, Linux, Nginx, and PM2 — from build to production."
+      }
+    }
+  },
+  "Skills": {
+    "eyebrow": "Technical Toolkit",
+    "description": "The languages, frameworks, and tools I use to build dependable backend services and modern web interfaces.",
+    "technologies": "Technologies",
+    "capabilities": "Core capabilities"
+  },
+  "Languages": {
+    "eyebrow": "Communication",
+    "levelLabel": "Proficiency",
+    "items": {
+      "khmer": {
+        "name": "Khmer",
+        "level": "Native",
+        "detail": "Native language used for everyday communication and collaboration."
+      },
+      "english": {
+        "name": "English",
+        "level": "Professional",
+        "detail": "Good writing with proficient speaking, listening, and reading skills."
+      },
+      "korean": {
+        "name": "Korean",
+        "level": "Beginner",
+        "detail": "Basic writing, speaking, listening, and reading skills, and continuing to learn."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "Let's Connect",
+    "title": "Interested in working together?",
+    "description": "Thank you for taking the time to explore my work. I'm open to junior full-stack and backend opportunities, and I'd love to hear about your team or next project.",
+    "action": "Contact Me",
+    "locationLabel": "Location",
+    "socialLabel": "Connect with me"
+  },
+  "Sections": {
+    "about": {
+      "title": "About Me",
+      "description": "A concise introduction and the story behind my work will go here."
+    },
+    "services": {
+      "title": "What Can I Do?",
+      "description": "The ways I can contribute to a team or product will go here."
+    },
+    "education": {
+      "title": "Education",
+      "description": "The foundation behind how I learn, design systems, and approach problems.",
+      "eyebrow": "Academic Background"
+    },
+    "experience": {
+      "title": "Training & Experience",
+      "description": "Hands-on training and project work that shaped the way I build software.",
+      "eyebrow": "Where I’ve Grown"
+    },
+    "skills": {
+      "title": "Skills",
+      "description": "The languages, frameworks, and tools I use to build dependable backend services and modern web interfaces."
+    },
+    "languages": {
+      "title": "Languages",
+      "description": "How I communicate with teams, clients, and collaborators.",
+      "eyebrow": "Communication"
+    },
+    "projects": {
+      "title": "Selected Projects",
+      "description": "Backend APIs, full-stack applications, and interfaces built to solve real problems.",
+      "eyebrow": "Things I’ve Built",
+      "viewAll": "View all projects"
+    },
+    "achievements": {
+      "title": "Achievements",
+      "description": "Milestones and recognition will go here."
+    },
+    "certificates": {
+      "title": "Certificates",
+      "description": "Training and awards from Korea Software HRD Center.",
+      "eyebrow": "Achievements",
+      "view": "View certificate",
+      "verify": "Verify credential"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact options will be added once they are ready."
+    }
+  },
+  "Theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggle": "Change theme",
+    "current": "Current theme: {theme}"
+  },
+  "Language": {
+    "label": "Language",
+    "en": "English",
+    "km": "ខ្មែរ",
+    "switch": "Change language",
+    "current": "Current language: {language}"
+  },
+  "Projects": {
+    "title": "My Projects",
+    "description": "A closer look at the APIs, full-stack applications, and interfaces I have built.",
+    "emptyTitle": "Projects coming soon",
+    "emptyDescription": "Project case studies will be published here as they are completed.",
+    "viewProject": "View project",
+    "backToProjects": "Back to projects",
+    "backHome": "Back to home",
+    "project": "Project",
+    "eyebrow": "Portfolio"
+  },
+  "Common": {
+    "backToTop": "Back to top",
+    "present": "Present",
+    "loading": "Loading…",
+    "downloadCv": "Download CV",
+    "cvComingSoon": "CV will be available soon.",
+    "contactComingSoon": "Contact details will be available soon."
+  },
+  "Footer": {
+    "rights": "© {year} Cheav Sarin. All rights reserved.",
+    "builtWith": "Designed & built by Cheav Sarin.",
+    "socialLabel": "Social links"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to home"
+  }
+}

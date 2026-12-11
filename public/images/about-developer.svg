@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" fill="none">
+  <title>A developer working at a desk with a laptop, coffee, and a plant</title>
+  <defs>
+    <linearGradient id="about-shirt" x1="173" y1="217" x2="278" y2="332" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63C7C0" />
+      <stop offset="1" stop-color="#39A7A5" />
+    </linearGradient>
+    <linearGradient id="about-laptop" x1="329" y1="214" x2="430" y2="287" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7E8F1" />
+      <stop offset="1" stop-color="#A5C3D4" />
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="315" cy="443" rx="201" ry="20" fill="#A0C6CC" opacity=".15" />
+  <path d="M131 444h396" stroke="#D5E5E9" stroke-width="2" stroke-linecap="round" />
+  <path d="M149 143v10m-5-5h10M454 183v12m-6-6h12" stroke="#A4D7D3" stroke-width="2" stroke-linecap="round" />
+  <circle cx="492" cy="333" r="4" fill="#A8CFDF" />
+  <circle cx="110" cy="304" r="4" fill="#ABD8D0" />
+
+  <!-- Airy code window above the workspace. -->
+  <g transform="translate(338 92) rotate(5)">
+    <rect x="4" y="5" width="115" height="77" rx="11" fill="#B6D8E1" opacity=".2" />
+    <rect width="115" height="77" rx="11" fill="#F6FBFD" stroke="#CFE2EB" stroke-width="1.5" />
+    <path d="M1 21h113" stroke="#DCEBF1" />
+    <circle cx="12" cy="11" r="2.5" fill="#8DC8C2" />
+    <circle cx="21" cy="11" r="2.5" fill="#C3DFE6" />
+    <circle cx="30" cy="11" r="2.5" fill="#C3DFE6" />
+    <path d="m30 36-10 10 10 10m53-20 10 10-10 10M63 31 51 61" stroke="#70B3BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <path d="m305 138 8-5m-6-11 7 3" stroke="#A8CDD4" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Desk and chair foundations. -->
+  <path d="m321 298-14 141h9l21-141ZM480 298l15 141h9l-8-141Z" fill="#B7CEDB" />
+  <path d="M325 349h166" stroke="#CDDEE7" stroke-width="6" />
+  <path d="M151 286v65c0 8 6 14 14 14h77" stroke="#9BB7C6" stroke-width="8" stroke-linecap="round" />
+  <path d="m168 362-12 77m67-77 14 77" stroke="#6B8A9F" stroke-width="7" stroke-linecap="round" />
+  <path d="M143 246c-2-12 5-20 17-20h10c8 0 15 6 17 14l20 81-42 7Z" fill="#D1E5EC" />
+  <path d="M151 245c-1-6 3-11 9-11h6c6 0 10 4 11 9l17 75-23 4Z" fill="#E7F2F5" />
+
+  <!-- Relaxed seated posture and navy trousers. -->
+  <path d="M203 313c25-10 53-9 83 6 8 4 12 11 10 20l-19 73-19-3 12-68-54-1Z" fill="#294A60" />
+  <path d="m258 404-4 20c-9 7-20 9-20 15 0 5 7 7 15 6l30-8 2-29Z" fill="#243A4D" />
+  <path d="m238 442 40-9" stroke="#E8F2F6" stroke-width="4" stroke-linecap="round" />
+  <path d="M190 308c-15 18-10 37 13 43l53 2 6 73h21l1-86c0-13-7-19-20-22l-33-10Z" fill="#385C73" />
+  <path d="m263 419-1 18c8 6 22 10 39 10 8 0 11-7 5-10l-22-14Z" fill="#213B4E" />
+  <path d="M264 445h40" stroke="#E6F1F5" stroke-width="4" stroke-linecap="round" />
+  <path d="M170 346h68c8 0 13 4 13 10v5h-82c-7 0-11-4-11-8s5-7 12-7Z" fill="#789BAC" />
+
+  <!-- Teal shirt and a friendly profile. -->
+  <path d="M209 210c-22-1-39 13-41 37l-5 67c14 19 45 22 70 11l11-56c4-32-8-55-35-59Z" fill="url(#about-shirt)" />
+  <path d="m207 214 4-31 23 2-1 30c-7 9-18 8-26-1Z" fill="#EBAA86" />
+  <path d="M212 191c7 8 13 11 22 9v-14Z" fill="#D79271" />
+  <path d="M200 150c3-20 29-29 46-15 10 9 11 22 9 33l8 11-9 4c-1 16-10 22-22 19-17-5-29-21-32-40Z" fill="#F4B991" />
+  <path d="M199 175c-10-8-14-20-10-33 4-15 17-25 34-22 8-5 21-3 27 2 11 8 9 18-1 23-8 3-18 1-27-3 0 15-6 23-13 28l-1 13Z" fill="#233D50" />
+  <path d="M197 139c5-10 15-15 26-13" stroke="#395970" stroke-width="4" stroke-linecap="round" />
+  <ellipse cx="209" cy="173" rx="7" ry="9" fill="#F4B991" transform="rotate(-14 209 173)" />
+  <path d="M208 171c3-2 5 1 4 4" stroke="#D99673" stroke-width="1.8" stroke-linecap="round" />
+  <path d="m244 159 5 1" stroke="#304255" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M243 185c4 2 7 1 10-1" stroke="#BE8062" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M234 238c7 3 10 9 11 18l5 22 54 4 1 14-67 1c-8 0-13-6-15-14l-9-30Z" fill="#EDAA85" />
+  <path d="M225 226c13 2 19 15 22 30l-26 9-11-22c-2-9 5-17 15-17Z" fill="#53BBB5" />
+  <path d="M185 247c-2 15-2 37-1 54" stroke="#87D7D0" stroke-width="3" stroke-linecap="round" />
+
+  <!-- The desk surface covers the far hand, creating a natural depth. -->
+  <path d="M252 292h258v11H252Z" fill="#AFC8D4" />
+  <path d="M249 287h264v8H249Z" fill="#DDEAF0" />
+  <path d="M249 287h264" stroke="#EDF6FA" stroke-width="2" />
+  <path d="m230 261 18 22 55-5 14 6-1 8-72 8c-6 0-10-3-14-7l-21-24Z" fill="#F4B991" />
+  <path d="m298 279 14-6c4-1 7-1 10 1l15 8c3 2 2 5-1 5l-17-4-5 8-13 1Z" fill="#F4B991" />
+  <path d="m315 277 13 6" stroke="#D99673" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M208 232c14-1 23 12 30 28l-24 16-15-23c-5-10-1-18 9-21Z" fill="#58C2BB" />
+
+  <!-- A softly metallic laptop, coffee, and living greenery. -->
+  <path d="m331 216 104-1-18 69-106 1Z" fill="#88ABBF" />
+  <path d="M336 214h96c3 0 5 2 4 5l-17 64H316l15-64c1-3 2-5 5-5Z" fill="url(#about-laptop)" />
+  <path d="m314 283-19 3c-4 1-4 5 0 5h124l9-7Z" fill="#87AABC" />
+  <path d="m315 284-17 3h118l7-3Z" fill="#D9E8F0" />
+  <path d="m370 243-6 6 6 6m17-12 6 6-6 6m-6-15-5 18" stroke="#F4FBFD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M457 266v17c0 7 19 7 19 0v-17" fill="#F0F7F9" stroke="#C1D8E1" stroke-width="1.5" />
+  <path d="M476 270c11-1 11 12 0 11" stroke="#BAD2DE" stroke-width="3" />
+  <ellipse cx="466.5" cy="266" rx="9.5" ry="3.5" fill="#D4E5EB" />
+  <path d="M466 257c-4-5 4-7 0-12" stroke="#B0CDD6" stroke-width="1.7" stroke-linecap="round" />
+  <path d="m493 268 3 15c1 6 18 6 19 0l3-15Z" fill="#75A7AF" />
+  <ellipse cx="505.5" cy="268" rx="12.5" ry="4" fill="#629099" />
+  <path d="M506 267v-35" stroke="#6A9F90" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M506 250c-14-1-20-13-14-17 8-3 15 8 14 17ZM506 241c-1-13 9-23 15-18 5 6-5 17-15 18Z" fill="#80BC9B" />
+  <path d="M506 260c-14-1-20-10-15-14 6-3 15 4 15 14Zm1-6c1-11 10-16 14-11 3 5-6 12-14 11Z" fill="#5DA787" />
+
+  <g transform="translate(105 370) rotate(-8)">
+    <rect width="55" height="41" rx="10" fill="#F0F8F7" stroke="#CDE5E2" />
+    <path d="m17 21 7 6 14-14" stroke="#6AB6AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
